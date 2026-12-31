@@ -1,4 +1,6 @@
 {
+  "minVersionApk": 0,
+  "minVersionPlay": 0,
   "announcement": {},
   "home": {
     "hidden": []
