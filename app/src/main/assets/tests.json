@@ -27901,6 +27901,18 @@
           "points": 9
         }
       ]
+    },
+    {
+      "id": "yerin-illik-ve-sutkaliq-hereketi-sinagi-1",
+      "kind": "Mövzu",
+      "title": "Yerin illik və sutkalıq hərəkəti — Mövzu sınağı",
+      "level": "Qarışıq",
+      "questions": [],
+      "code": "Yerin illik hərəkəti ",
+      "passScore": 70,
+      "timeSec": 0,
+      "author": "Coğrafiya.org",
+      "desc": "Yerin illik və sutkalıq hərəkətləri mövzusu üzrə 10 suallıq mövzu sınağı. Sınaq oxun meylliliyi, gündönümü və bərabərlik tarixləri, Günəşin düşmə bucağı, kölgə uzunluğu, işıqlanma qurşaqları, saat qurşaqları və yerli/qurşaq vaxtının hesablanmasını əhatə edir."
     }
   ]
 }
